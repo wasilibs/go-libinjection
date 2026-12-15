@@ -3,7 +3,7 @@ module github.com/wasilibs/go-libinjection/wafbench/build
 go 1.26.0
 
 require (
-	github.com/curioswitch/go-build v0.10.0
+	github.com/curioswitch/go-build v0.11.0
 	github.com/goyek/x v0.4.0
 )
 
